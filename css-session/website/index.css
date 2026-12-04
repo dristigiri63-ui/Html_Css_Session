@@ -1,0 +1,58 @@
+/* universal selector{ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    /*margin: 0%;*/
+}
+
+header {
+    background-color: #222;
+    color: white;
+    padding: 10px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav a {
+margin-left: 10px;
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+}
+
+nav a:hover {
+    background-color:whitesmoke;
+    color: black;
+}
+
+button {
+    width: 100%;
+    background-color: rgb(59, 59, 255);
+    color: white;
+    border: none;
+    padding: 10px;
+}
+
+.card {
+    background-color: aliceblue;
+    padding: 10px;
+    margin: 15px;
+    text-align: center;
+}
+
+h1 {
+    margin: 30px;
+}
+
+.products{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
